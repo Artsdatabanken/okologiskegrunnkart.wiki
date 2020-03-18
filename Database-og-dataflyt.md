@@ -13,3 +13,26 @@
 ## Databasemodell 
 
 ![image](https://user-images.githubusercontent.com/17450081/76973577-6dd14780-6930-11ea-81dd-59b00fe5d16f.png)
+
+* Alle modellene inneholder unike id'er
+* Kartlag inneholder alle felt som benyttes til fremstilling av kartlagene:
+  * tittel - navnet på kartlaget
+  * wmsurl - for innhenting av kartlag
+  * wmslayer - for å spesifisere hvilket kartlag i en bundle man er ute etter
+  * faktaark - lenke til side om temaet fra dataleverandør
+  * klikkurl - lenke til punktapi
+  * klikktekst - spesifiserer hvilke tekstlige svar som hentes ut fra en bundle
+  * type - fremmednøkkelrelasjon til modellen type
+  * dataeier - påkrevd fremmednøkkelrelasjon til modellen dataeier
+  * tema - fremmednøkkelrelasjon til modellen tema
+  * tag - mange til mange-relasjon til modellen tag
+* type
+  * tittel
+* tema
+  * tittel
+* tag
+  * tittel
+* dataeier
+  * tittel
+  * logourl (ikke i bruk per nå)
+  * url (ikke i bruk per nå)
