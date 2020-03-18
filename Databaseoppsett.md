@@ -4,4 +4,4 @@
 
 ### Databasemodell 
 
-![image](https://user-images.githubusercontent.com/17450081/76973386-26e35200-6930-11ea-8796-438595efd144.png)
+![image](https://user-images.githubusercontent.com/17450081/76973577-6dd14780-6930-11ea-81dd-59b00fe5d16f.png)
