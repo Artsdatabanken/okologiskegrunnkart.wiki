@@ -1,0 +1,1 @@
+Her vil det finnes en del forklaringer på hvordan å bruke forvaltningsportalen. Ettersom siden ennå er under utvikling vil det kunne endre seg litt over tid.
