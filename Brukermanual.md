@@ -1,5 +1,14 @@
 Her vil det finnes en del forklaringer på hvordan å bruke forvaltningsportalen. Ettersom siden ennå er under utvikling vil det kunne endre seg litt over tid.
 
+## 0. Å bevege seg i kartet og bytte bakgrunnskart
+- Du kan dra kartet rundt via musepekeren
+- Du kan forstørre og forminske ved å bruke scrollhjulet på datamusen
+- Du kan forstørre og forminske ved å bruke + og - knappene i nedre høyre hjørne av kartet
+- Du kan endre bakgrunnskart via knappen i nedre venstre hjørne av kartet. 
+  - Når du klikker på den får du opp de tilgjengelige alternativene
+  - Når du klikker på en av disse knappene, byttes kartet
+  - KLikk på den samme bakgrunnskartknappen igjen for å lukke boksen 
+
 ## 1. Å skru av og på et kartlag
 Hvis du er på en større skjerm vil du finne en liste over tilgjengelige kartlag i en fane på høyresiden, og på mobiltelefon eller små skjermer vil denne samme listen befinne seg nederst i vinduet. Fremfor hvert av navnene på disse kartlagene vises det en knapp/ikon som er formet som et øye med en strek over. Om du klikker på dette øyet, vil det endre seg til et øye uten strek over, og kartlaget vil vises.
 
@@ -13,11 +22,11 @@ Bruk søkebaren. Forklaring vil utdypes etterhvert
 ## 3. Å filtrere listen over kartlag
 Kommer
 
-## Å velge kartlag 
+## 4. Å velge kartlag 
 Kommer
 
-## Klikk-i-kart
+## 5. Klikk-i-kart
 Kommer
 
-## Søk i alle kartlag
+## 6. Søk i alle kartlag
 Kommer
