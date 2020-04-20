@@ -77,7 +77,7 @@ I tillegg til tekst.
 
 Eksempel:
 ```json
- { navn: 'Oslo', areal: 22 }
+ { "navn": "Oslo", "areal": 22 }
 ``` 
 Klikktekst: {navn} ({areal} km^2)
 Gir: Oslo (22 km^2)
