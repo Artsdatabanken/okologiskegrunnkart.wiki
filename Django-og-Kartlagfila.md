@@ -79,8 +79,8 @@ Eksempel:
 ```json
  { "navn": "Oslo", "areal": 22 }
 ``` 
-Klikktekst: {navn} ({areal} km^2)
-Gir: Oslo (22 km^2)
+- Klikktekst: {navn} ({areal} km^2)
+- Gir resultat: Oslo (22 km^2)
 
 ### LegendeUrl 
 
