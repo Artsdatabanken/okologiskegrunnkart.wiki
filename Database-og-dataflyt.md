@@ -36,3 +36,7 @@
   * tittel
   * logourl (ikke i bruk per nå)
   * url (ikke i bruk per nå)
+
+## Kartdata
+
+Kartdata mellomlagres i en PostgreSQL database.  Dataene synkroniseres fra GeoNorge med [Klient for massiv nedlasting](https://www.geonorge.no/verktoy/APIer-og-grensesnitt/massivnedlastingsklient/) og importeres så inn i database med en [lastejobb](https://github.com/Artsdatabanken/forvaltningsportal/blob/master/lastejobb/README.md)
