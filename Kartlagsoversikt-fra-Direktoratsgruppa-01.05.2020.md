@@ -46,3 +46,35 @@ Antall | Ansvarlig   etat | Dataforvalter | Navn   kartlag | I   Geonorge pr. 01
 41 | NVE | NVE | Flomsoner | JA | JA
 42 | NVE | NVE | Innsjødatabase | JA | JA
 43 | NVE | NVE | Vannforekomster   (kartlag "økologisk tilstand og potensial" for elver, innsjøer og   kystvann) | JA | JA
+
+# Liste 2. 
+## Administrative støttekart som kan inngå i portal for økologisk grunnkart til lansering
+
+
+Antall | Innspilt   av | Ansvarlig   etat | Dataforvalter | Navn   kartlag | Tilrettelagt   for Geonorge pr. 01.03.2020
+-- | -- | -- | -- | -- | --
+1 | Fiskeridirektoratet | Fiskeridirektoratet | Fiskeridirektoratet | Fjordlinjer   - Kysttorskregulering | JA
+2 | Fiskeridirektoratet | Fiskeridirektoratet | Fiskeridirektoratet | Korallrev -   forbudsområder | JA
+3 | Fiskeridirektoratet | Fiskeridirektoratet | Fiskeridirektoratet | Nasjonale   laksefjorder | JA
+4 | Fiskeridirektoratet | Fiskeridirektoratet | Fiskeridirektoratet | Tare -   høstefelt | JA
+5 | Fiskeridirektoratet | Fiskeridirektoratet | Fiskeridirektoratet | Verneområde   - bunnhabitat | JA
+6 | Landbruks-direktoratet | Landbruksdirektoratet | NIBIO | Nøkkelbiotoper   (del av Miljøregistreringer i skog- MiS figurer) | JA
+7 | Flere   sektorer | Miljødirektoratet | Miljødirektoratet | Prioriterte   arter (PA) (del av Arter av nasjonal forvaltningsinteresse) | JA
+8 | Flere   sektorer | Miljødirektoratet | Miljødirektoratet | Utvalgte   naturtyper (UN) | JA
+9 | Miljødirektoratet | Miljødirektoratet | Miljødirektoratet | Naturvernområder | JA
+10 | Miljødirektoratet | Miljødirektoratet | Miljødirektoratet | Naturvernområder   - Foreslåtte | JA
+11 | Miljødirektoratet | Miljødirektoratet | Miljødirektoratet | Ramsar-områder | JA
+12 | Forsvarsbygg | Miljødirektoratet | Miljødirektoratet | Forurenset   grunn | JA
+13 | Forsvarsbygg | Miljødirektoratet | Miljødirektoratet | Kulturlandskap   - utvalgte | JA
+14 | Miljødirektoratet | Landbruks-direktoratet | NiBIO | Vernskog | JA
+15 | Forsvarsbygg | Riksantikvaren |   | Kulturminner   - Lokaliteter | JA
+16 | Norges   geologiske undersøkelse | Norges   geologiske undersøkelse |   | Mineralressurser,   arealdekning og verdivurdering | JA
+17 | Norges   geologiske undersøkelse | Norges   geologiske undersøkelse |   | Grus og   pukk | JA
+18 | Norges   geologiske undersøkelse | Norges   geologiske undersøkelse |   | Geologisk   arv | JA
+19 | Miljødirektoratet | Miljødirektoratet |   | Kulturlandskap   - utvalgte | JA
+20 | NVE | NVE | NVE | Verneplan   for vassdrag | JA
+21 | Miljødirektoratet | NVE | NVE | Skredhendelser | JA
+22 | Miljødirektoratet | NVE | NVE | Vannkraft,   Utbygd og ikke utbygd | JA
+23 | Miljødirektoratet | NVE | NVE | Dybdekart | JA
+24 | Miljødirektoratet | NVE | NVE | Nedbørfelt   til hav | JA
+25 | Miljødirektoratet | NVE | NVE | Sidenedbørsfelt | JA
