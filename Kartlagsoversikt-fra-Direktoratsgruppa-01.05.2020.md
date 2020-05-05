@@ -78,3 +78,30 @@ Antall | Innspilt   av | Ansvarlig   etat | Dataforvalter | Navn   kartlag | Til
 23 | Miljødirektoratet | NVE | NVE | Dybdekart | JA
 24 | Miljødirektoratet | NVE | NVE | Nedbørfelt   til hav | JA
 25 | Miljødirektoratet | NVE | NVE | Sidenedbørsfelt | JA
+
+# Liste 3. 
+## Kartlag som bør vurderes inkludert i portalen etter lansering 
+
+Antall | Ansvarlig   etat | Dataforvalter | Navn   kartlag | I   Geonorge pr. 01.03.2020 | I   Geonorge innen 01.06.20 | Økologisk   kartlag/ støttekart
+-- | -- | -- | -- | -- | -- | --
+1 | Artsdatabanken | Artsdatabanken | Natursystem-typer   etter NiN, saltvannsbunn-systemer | NEI | Usikkert | økologisk
+2 | Artsdatabanken | Artsdatabanken | Funksjonsområder   for arter | NEI | NEI | økologisk
+3 | Fiskeridirektoratet | Fiskeridirektoratet | Hummer   fredningsområder | NEI | NEI | støttekart
+4 | Fiskeridirektoratet | Fiskeridirektoratet | Kysttorsk   regulering i Oslo-fjorden- stengte områder | NEI | NEI | støttekart
+5 | Fiskeridirektoratet | Fiskeridirektoratet | Kysttorsk   regulering i Oslo-fjorden- tråling forbudssoner | NEI | NEI | støttekart
+6 | Fiskeridirektoratet | Fiskeridirektoratet | Gytefelt   Torsk MB | NEI | NEI | økologisk
+7 | Miljødirektoratet | Miljødirektoratet | Skogøkologisk   grunnkart | NEI | NEI | økologisk
+8 | Norges   geologiske undersøkelse | NGU | Modellerte   landformer | NEI | NEI | økologisk
+9 | Norges geologiske   undersøkelse | NGU | Avledete   kvartærgeologiske tema | NEI | NEI | økologisk
+10 | Norges   geologiske undersøkelse | NGU | Avvikende   berggrunn, kis | NEI | NEI | økologisk
+11 | Norges   geologiske undersøkelse | NGU | Avvikende   berggrunn P+K | NEI | NEI | økologisk
+12 | Norges   geologiske undersøkelse | NGU | Grotter og   karst | NEI | NEI | økologisk
+13 | Norges   geologiske undersøkelse | NGU | Jordkjemi | NEI | NEI | økologisk
+14 | Norges   geologiske undersøkelse | NGU | Tilgjengelig   kalkrikhet i jordsmonn | NEI | NEI | økologisk
+15 | Norges geologiske   undersøkelse | NGU | Bunnsedimenter   (dannelse), detaljert | NEI | NEI | økologisk
+16 | Norges   geologiske undersøkelse | NGU/ADB | LKM   Finmaterialinnhold | NEI | NEI | økologisk
+17 | Norges   geologiske undersøkelse | NGU/ADB | LKM   Erosjonsmotstand | NEI | NEI | økologisk
+18 | Norges   geologiske undersøkelse | NGU/ADB | NiN marine   hovedtyper | NEI | NEI | økologisk
+19 | Norges   geologiske undersøkelse | NGU | Glasiale   landformer | NEI | NEI | økologisk
+20 | NVE | NVE | Innsjø- og   elvetyper | NEI | Usikkert | økologisk
+
