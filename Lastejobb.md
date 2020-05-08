@@ -1,5 +1,3 @@
-# Lastejobb
-
 Laster ned kart ved hjelp av [Massiv nedlastingsklient](https://www.geonorge.no/verktoy/APIer-og-grensesnitt/massivnedlastingsklient/) og importerer i Postgres-databasen.
 
 ## Kartlag
