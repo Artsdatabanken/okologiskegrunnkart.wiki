@@ -9,7 +9,7 @@ Statisk lenke (url) til ekstern "produktark" informasjonsside.
 
 Lenke til HTML faktaark (URL) for en geografisk lokasjon.  I URLen kan følgende variabler brukes:
 
- - {lat}: Lengdegrad (flyttak, geografisk EPSG:4326)
+ - {lat}: Lengdegrad (flyttall, geografisk EPSG:4326)
  - {lon}: Breddegrad (flyttall, geografisk EPSG:4326)
  - {bbox}: Axis-aligned bounding box i WMS-format, eks. 63,10,64,11 
 
