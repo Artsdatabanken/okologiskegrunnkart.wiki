@@ -7,7 +7,7 @@ Her vil det finnes en del forklaringer på hvordan å bruke forvaltningsportalen
 - Du kan endre bakgrunnskart via knappen i nedre venstre hjørne av kartet. 
   - Når du klikker på den får du opp de tilgjengelige alternativene
   - Når du klikker på en av disse knappene, byttes kartet
-  - KLikk på den samme bakgrunnskartknappen igjen for å lukke boksen 
+  - Klikk på den samme bakgrunnskartknappen igjen for å lukke boksen 
 
 ## Å skru av og på et kartlag
 Hvis du er på en større skjerm vil du finne en liste over tilgjengelige kartlag i en fane på høyresiden, og på mobiltelefon eller små skjermer vil denne samme listen befinne seg nederst i vinduet. Fremfor hvert av navnene på disse kartlagene vises det en knapp/ikon som er formet som et øye med en strek over. Om du klikker på dette øyet, vil det endre seg til et øye uten strek over, og kartlaget vil vises.
@@ -26,7 +26,7 @@ Alle akrtlag er tilordnet tema og ulike "tags" for å hjelpe brukeren å finne f
 Mange av kartlagoppføringene inneholder flere varianter av uttegning/utfgurering. Ved å maksimeree kartlagselementet (liten hake helt til høyre) seer du hvilke elemente som er synlige. her kan su selv skru av/på de ulike variantene. Tegniforklaringen for den enkelte variant finner du ved å maksimere de ulike variantene.
  
 ## Klikk-i-kart
-Ved å klikke med musas venstreknapp på et punkt i kartet vil du åpnes et vindu med informasjon tilgjegnelig i dette punktet. Stedsnavn, koordinater og treff i kartlagene du har aktivert/aktive. Ønsker du å se informasjon også fra kartlag du ikke har aktive velger du "Søk informasjon for alle lag i dette punktet". Under hvert element i lista som dukker opp ser du tilgjengelig inforasjon fra de aktuelle kartlaga. Du kan benytte øyekanpp for å se kartlagene, ohg kan klikke deg videre til dataeiers faktaark der dette er tilgjengelig. 
+Ved å klikke med musas venstreknapp på et punkt i kartet vil du åpnes et vindu med informasjon tilgjegnelig i dette punktet. Stedsnavn, koordinater og treff i kartlagene du har aktivert/aktive. Ønsker du å se informasjon også fra kartlag du ikke har aktive velger du "Søk informasjon for alle lag i dette punktet". Under hvert element i lista som dukker opp ser du tilgjengelig inforasjon fra de aktuelle kartlaga. Du kan benytte øyekanpp for å se kartlagene, og kan klikke deg videre til dataeiers faktaark der dette er tilgjengelig. 
 
 ## 6. Søk i alle kartlag
 Kommer
