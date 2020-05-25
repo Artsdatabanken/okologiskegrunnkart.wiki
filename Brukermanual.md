@@ -17,14 +17,14 @@ Hvis du likevel ikke får opp kartlaget:
 - Det er noen kartlag som ennå mangler innhold eller ikke er lenket opp, da applikasjonen ennå ikke er ferdig. Det kommer etterhvert :)
 
 ## Å søke på et sted eller etter et kartlag
-Bruk søkevinduet. Forklaring vil utdypes etterhvert
+- Det er et globalt søk i forvatningsportalen. Du kan søke på fylke/kommune/stedsnavn/kartlagsnavn i søkevinduet. Det er også mulig å søke på kommune-, gårds-, bruks og teig/seksjonsnummer.
 
 ## Å filtrere listen over kartlag
 Alle akrtlag er tilordnet tema og ulike "tags" for å hjelpe brukeren å finne fram i de relevante kartlagene. Disse finner du i kartlagsmenyen "Listeinstillinger og filtere". Tema og tags finner du også på hvert enkelt element i kartlagslista.
 
 ## Å velge kartlag 
-Kommer
-
+Mange av kartlagoppføringene inneholder flere varianter av uttegning/utfgurering. Ved å maksimeree kartlagselementet (liten hake helt til høyre) seer du hvilke elemente som er synlige. her kan su selv skru av/på de ulike variantene. Tegniforklaringen for den enkelte variant finner du ved å maksimere de ulike variantene.
+ 
 ## Klikk-i-kart
 Ved å klikke med musas venstreknapp på et punkt i kartet vil du åpnes et vindu med informasjon tilgjegnelig i dette punktet. Stedsnavn, koordinater og treff i kartlagene du har aktivert/aktive. Ønsker du å se informasjon også fra kartlag du ikke har aktive velger du "Søk informasjon for alle lag i dette punktet". Under hvert element i lista som dukker opp ser du tilgjengelig inforasjon fra de aktuelle kartlaga. Du kan benytte øyekanpp for å se kartlagene, ohg kan klikke deg videre til dataeiers faktaark der dette er tilgjengelig. 
 
