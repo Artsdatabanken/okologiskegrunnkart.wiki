@@ -37,20 +37,11 @@ Kartkoordinater som brukes for å sette opp formatstrenger for klikk i kart.  De
 
 2 linjer med formatteringsstreng som angir hvilke felter og evt. statisk tekst som skal vises på linje 1 og 2 i listeelementet som viser informasjon for punkt i kartet.  Wms-assistenten har hjelpeverktøy for å sette opp disse med "pek og klikk".
 
-
-
-### KlikkUrl
-
-Lenke til en tjeneste som gir data om punktet brukeren klikker på. I URLen kan de samme variablene som for faktaark brukes. For WMS blir denne utledet fra de andre feltene.
-
-### Klikktekst
-
-Uttrykk som forteller hvordan felter fra svaret fra KlikkUrl skal presenteres i skjermbildet.  I strengen kan følgende typer variabler brukes:
+I strengen kan følgende typer variabler brukes:
 
  - <Image ..> - Viser en React komponent
  - {variabel} - Plukker ut en variabel fra dataene
-
-I tillegg til tekst.
+ - Statisk tekst
 
 Eksempel:
 ```json
@@ -59,6 +50,10 @@ Eksempel:
 - Klikktekst: **{navn} ({areal} km²)**
 - Gir resultat: **Oslo (22 km²)**
 
+### KlikkUrl
+
+Lenke til en tjeneste som gir data om punktet brukeren klikker på. I URLen kan de samme variablene som for faktaark brukes. For WMS blir denne utledet fra de andre feltene.
+
 ### LegendeUrl 
 
-Lenke til et statisk bilde som viser tegnforklaring for kartlaget
+Lenke til et statisk bilde som viser tegnforklaring for kartlaget.  For WMS utledes denne ut fra de andre feltene.
