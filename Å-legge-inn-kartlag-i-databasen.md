@@ -13,9 +13,20 @@ Lenke til HTML faktaark (URL) for en geografisk lokasjon.  I URLen kan følgende
  - {lon}: Breddegrad (flyttall, geografisk EPSG:4326)
  - {bbox}: Axis-aligned bounding box i WMS-format, eks. 63,10,64,11 
 
+### WmsUrl
+
+URLen til selve karttjenesten. Kan enten angis bar, bare med rotkatalogen til tjenesten eller med fullstendig capabilities URL (`request=GetCapabilities` osv).
+
+### Wms version
+
+Angir om tjenesten støtter WMS 1.1.0 eller 1.3.0.  Avgjør hvordan parametre håndteres.  Feltet settes automatisk.
+
+### Projeksjon
+
+Angir i hvilken projeksjon 
 ### KlikkUrl
 
-Lenke til en tjeneste som gir data om punktet brukeren klikker på. I URLen kan de samme variablene som for faktaark brukes.
+Lenke til en tjeneste som gir data om punktet brukeren klikker på. I URLen kan de samme variablene som for faktaark brukes. For WMS blir denne utledet fra de andre feltene.
 
 ### Klikktekst
 
