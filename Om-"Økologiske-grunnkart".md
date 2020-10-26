@@ -10,17 +10,17 @@ Miljødirektoratet har i samråd med direktoratsgruppen utarbeidet kriterier for
 Gruppen er en viktig rådgiver til Miljødirektoratets arbeid med grunnkartet.
 
 ## Liste over medlemmer i Direkortatsgruppa for økologisk grunnkart
-Miljødirektoratet
-Artsdatabanken
-Fiskeridirektoratet
-Forsvarsbygg
-Jernbanedirektoratet
-Kartverket
-Kystverket
-Landbruksdirektoratet
-Norges Geologiske Undersøkelse
-Norges vassdrags- og energidirektorat
-Vegdirektoratet
+* Miljødirektoratet
+* Artsdatabanken
+* Fiskeridirektoratet
+* Forsvarsbygg
+* Jernbanedirektoratet
+* Kartverket
+* Kystverket
+* Landbruksdirektoratet
+* Norges Geologiske Undersøkelse
+* Norges vassdrags- og energidirektorat
+* Vegdirektoratet
 
 ## Dataeiere og datasett
 
