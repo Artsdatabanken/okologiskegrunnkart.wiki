@@ -12,21 +12,25 @@ Her vil det finnes en del forklaringer på hvordan å bruke forvaltningsportalen
 ## Å skru av og på et kartlag
 Hvis du er på en større skjerm vil du finne en liste over tilgjengelige kartlag i en fane på høyresiden, og på mobiltelefon eller små skjermer vil denne samme listen befinne seg nederst i vinduet. Fremfor hvert av navnene på disse kartlagene vises det en knapp/ikon som er formet som et øye med en strek over. Om du klikker på dette øyet, vil det endre seg til et øye uten strek over, og kartlaget vil vises.
 
-Hvis du likevel ikke får opp kartlaget:
-- Det er ikke alle kartlag som er tilgjengelige på alle zoomnivå
-- Det er noen kartlag som ennå mangler innhold eller ikke er lenket opp, da applikasjonen ennå ikke er ferdig. Det kommer etterhvert :)
+
 
 ## Å søke på et sted eller etter et kartlag
-- Det er et globalt søk i forvatningsportalen. Du kan søke på fylke/kommune/stedsnavn/kartlagsnavn i søkevinduet. Det er også mulig å søke på kommune-, gårds-, bruks og teig/seksjonsnummer.
+- Det er et globalt søk i forvatningsportalen. Du kan søke på fylke/kommune/stedsnavn/kartlag/tema i søkevinduet. Det er også mulig å søke på kommune-, gårds- og bruksnummer (eks. 5001-413-21)
 
 ## Å filtrere listen over kartlag
-Alle akrtlag er tilordnet tema og ulike "tags" for å hjelpe brukeren å finne fram i de relevante kartlagene. Disse finner du i kartlagsmenyen "Listeinstillinger og filtere". Tema og tags finner du også på hvert enkelt element i kartlagslista.
+Alle akrtlag er tilordnet tema og ulike "emneknagger" for å hjelpe brukeren å finne fram i de relevante kartlagene. Disse finner du i kartlagsmenyen "Filter". Tema og tags finner du også på hvert enkelt element i kartlagslista. Du kan også selv velge hvordan lista over kartlag skal sorteres.
 
 ## Å velge kartlag 
-Mange av kartlagoppføringene inneholder flere varianter av uttegning/utfgurering. Ved å maksimeree kartlagselementet (liten hake helt til høyre) seer du hvilke elemente som er synlige. her kan su selv skru av/på de ulike variantene. Tegniforklaringen for den enkelte variant finner du ved å maksimere de ulike variantene.
+Mange av kartlagoppføringene inneholder flere varianter av uttegning/utfgurering. Ved å maksimeree kartlagselementet (liten hake helt til høyre) velger du selv hvilke som er synlige i kartet. Her kan su selv skru av/på de ulike variantene. 
  
 ## Klikk-i-kart
-Ved å klikke med musas venstreknapp på et punkt i kartet vil du åpnes et vindu med informasjon tilgjegnelig i dette punktet. Stedsnavn, koordinater og treff i kartlagene du har aktivert/aktive. Ønsker du å se informasjon også fra kartlag du ikke har aktive velger du "Søk informasjon for alle lag i dette punktet". Under hvert element i lista som dukker opp ser du tilgjengelig inforasjon fra de aktuelle kartlaga. Du kan benytte øyekanpp for å se kartlagene, og kan klikke deg videre til dataeiers faktaark der dette er tilgjengelig. 
+Ved å klikke med musas venstreknapp på et punkt i kartet vil du åpnes et vindu i venstremargen med informasjon tilgjegnelig i dette punktet. Stedsnavn, koordinater og treff i kartlagene du har aktivert/aktive. Ønsker du å se informasjon også fra kartlag du ikke har aktive velger du "Søk informasjon for alle lag i dette punktet". Under hvert element i lista som dukker opp ser du tilgjengelig informasjon fra de aktuelle kartlaga. Antall treff i de ulike kartlagene angis med en grønn boble i ikonet for kartlaget. Ved å maksimere elementet får du detaljert informasjon om hva som finnes i det aktuelle området, og kan dersom dataeier tilbyr et faktaark finner du en lenke her.
 
-## 6. Søk i alle kartlag
-Kommer
+## Marker grenser
+Etter å ha klikket i kartet vil du i venstremargens infoboks kunne nakismere et elemnet som heter masrker grenser. Her kan du velge å markere eiendomsgrenser, kommune- og/eller fylkesgrenser. 
+
+## Polygon
+Du kan enten få informasjon fra et punkt eller ved hjelp av et polygon. Du velger variant øverst til venstre i kartvinduet. Her kan du selv definere et eget polygon (ved å tegne i kartet), elelr velge fra en predefinert list over tilgjegnelige geometrioer (fylker, kommuner, eiendommer). Ved å velge f.eks. kommune, og deretter klikke rundt i kartet endres polygonet i tråd med hvor du klikker.
+
+Du kan også få generert en arealrapport i denne modusen. Etter å ha valgt hvilket polygon du ønsker, går du videre til "arealrapport". Her krysser du av for hvilke datasett du ønsker at skal inngå i din arealrapport. Listen over tilgjengelige datasett er desvrerre ikke like omfattende som for punktinformasjon. Artsdatabaken vil legge til flere datasett i denne lsiten etter vhert som dataeiere tilbyr sine datasett som vektordata.
+
