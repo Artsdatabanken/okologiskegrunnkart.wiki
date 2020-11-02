@@ -21,7 +21,10 @@ Gruppen er en viktig rådgiver til Miljødirektoratets arbeid med grunnkartet.
 * Norges Geologiske Undersøkelse
 * Norges vassdrags- og energidirektorat
 * Vegdirektoratet
+* Norsk Polarinstitutt
+* Direktoratet for mineralforvaltning med Bergmesteren for Svalbard
 
 ## Dataeiere og datasett
 
 ## Geonorge
+Data i Økologiske grunnkart er  tilgjengelig i [Geonorges Kartkatalog](https://kartkatalog.geonorge.no/?nationalinitiative=%C3%98kologiskGrunnkart)
