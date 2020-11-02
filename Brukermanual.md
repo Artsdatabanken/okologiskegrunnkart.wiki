@@ -12,6 +12,9 @@ Her vil det finnes en del forklaringer på hvordan å bruke forvaltningsportalen
 ## Å skru av og på et kartlag
 Hvis du er på en større skjerm vil du finne en liste over tilgjengelige kartlag i en fane på høyresiden, og på mobiltelefon eller små skjermer vil denne samme listen befinne seg nederst i vinduet. Fremfor hvert av navnene på disse kartlagene vises det en knapp. Om du klikker på denne knappen, blir kanppen grønn (aktiv), og kartlaget vil vises.
 
+## Å velge kartlag 
+Mange av kartlagoppføringene inneholder flere varianter av uttegning/utfgurering. Ved å maksimeree kartlagselementet (liten hake helt til høyre) velger du selv hvilke som er synlige i kartet. Her kan su selv skru av/på de ulike variantene. Kartlag som inneholder mer enn en variant har en funksjon for å legge til alle varianter.
+
 ## Tegnforklaring/legend
 Hver gang du aktiverer et kartlag blir tegnforklaringen for det aktuelle laget tilgjengelig i "Tegnforklaring" øverst i kartlagsmenyen. Anatall aktive kartlag vises i et grønt symbol på ikonet for tegnforklaring. 
 
@@ -21,9 +24,6 @@ Hver gang du aktiverer et kartlag blir tegnforklaringen for det aktuelle laget t
 ## Å filtrere listen over kartlag
 Alle akrtlag er tilordnet tema og ulike "emneknagger" for å hjelpe brukeren å finne fram i de relevante kartlagene. Disse finner du i kartlagsmenyen "Filter". Tema og tags finner du også på hvert enkelt element i kartlagslista. Du kan også selv velge hvordan lista over kartlag skal sorteres.
 
-## Å velge kartlag 
-Mange av kartlagoppføringene inneholder flere varianter av uttegning/utfgurering. Ved å maksimeree kartlagselementet (liten hake helt til høyre) velger du selv hvilke som er synlige i kartet. Her kan su selv skru av/på de ulike variantene. 
- 
 ## Klikk-i-kart
 Ved å klikke med musas venstreknapp på et punkt i kartet vil du åpnes et vindu i venstremargen med informasjon tilgjegnelig i dette punktet. Stedsnavn, fylke/kommune, koordinater og treff i kartlagene du har aktivert/aktive. Ønsker du å se informasjon også fra kartlag du ikke har aktive velger du "Søk informasjon for alle lag i dette punktet". Under hvert element i lista som dukker opp ser du tilgjengelig informasjon fra de aktuelle kartlaga. Antall treff i de ulike kartlagene angis med en grønn boble i ikonet for kartlaget. Ved å klikke på elementet får du detaljert informasjon om hva som finnes i det aktuelle området, og kan dersom dataeier tilbyr et faktaark finner du en lenke her.
 
