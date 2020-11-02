@@ -10,9 +10,10 @@ Her vil det finnes en del forklaringer på hvordan å bruke forvaltningsportalen
   - Klikk på den samme bakgrunnskartknappen igjen for å lukke boksen 
 
 ## Å skru av og på et kartlag
-Hvis du er på en større skjerm vil du finne en liste over tilgjengelige kartlag i en fane på høyresiden, og på mobiltelefon eller små skjermer vil denne samme listen befinne seg nederst i vinduet. Fremfor hvert av navnene på disse kartlagene vises det en knapp/ikon som er formet som et øye med en strek over. Om du klikker på dette øyet, vil det endre seg til et øye uten strek over, og kartlaget vil vises.
+Hvis du er på en større skjerm vil du finne en liste over tilgjengelige kartlag i en fane på høyresiden, og på mobiltelefon eller små skjermer vil denne samme listen befinne seg nederst i vinduet. Fremfor hvert av navnene på disse kartlagene vises det en knapp. Om du klikker på denne knappen, blir kanppen grønn (aktiv), og kartlaget vil vises.
 
-
+## Tegnforklaring/legend
+Hver gang du aktiverer et kartlag blir tegnforklaringen for det aktuelle laget tilgjengelig i "Tegnforklaring" øverst i kartlagsmenyen. Anatall aktive kartlag vises i et grønt symbol på ikonet for tegnforklaring. 
 
 ## Å søke på et sted eller etter et kartlag
 - Det er et globalt søk i forvatningsportalen. Du kan søke på fylke/kommune/stedsnavn/kartlag/tema i søkevinduet. Det er også mulig å søke på kommune-, gårds- og bruksnummer (eks. 5001-413-21)
@@ -24,7 +25,7 @@ Alle akrtlag er tilordnet tema og ulike "emneknagger" for å hjelpe brukeren å 
 Mange av kartlagoppføringene inneholder flere varianter av uttegning/utfgurering. Ved å maksimeree kartlagselementet (liten hake helt til høyre) velger du selv hvilke som er synlige i kartet. Her kan su selv skru av/på de ulike variantene. 
  
 ## Klikk-i-kart
-Ved å klikke med musas venstreknapp på et punkt i kartet vil du åpnes et vindu i venstremargen med informasjon tilgjegnelig i dette punktet. Stedsnavn, koordinater og treff i kartlagene du har aktivert/aktive. Ønsker du å se informasjon også fra kartlag du ikke har aktive velger du "Søk informasjon for alle lag i dette punktet". Under hvert element i lista som dukker opp ser du tilgjengelig informasjon fra de aktuelle kartlaga. Antall treff i de ulike kartlagene angis med en grønn boble i ikonet for kartlaget. Ved å maksimere elementet får du detaljert informasjon om hva som finnes i det aktuelle området, og kan dersom dataeier tilbyr et faktaark finner du en lenke her.
+Ved å klikke med musas venstreknapp på et punkt i kartet vil du åpnes et vindu i venstremargen med informasjon tilgjegnelig i dette punktet. Stedsnavn, fylke/kommune, koordinater og treff i kartlagene du har aktivert/aktive. Ønsker du å se informasjon også fra kartlag du ikke har aktive velger du "Søk informasjon for alle lag i dette punktet". Under hvert element i lista som dukker opp ser du tilgjengelig informasjon fra de aktuelle kartlaga. Antall treff i de ulike kartlagene angis med en grønn boble i ikonet for kartlaget. Ved å klikke på elementet får du detaljert informasjon om hva som finnes i det aktuelle området, og kan dersom dataeier tilbyr et faktaark finner du en lenke her.
 
 ## Marker grenser
 Etter å ha klikket i kartet vil du i venstremargens infoboks kunne nakismere et elemnet som heter masrker grenser. Her kan du velge å markere eiendomsgrenser, kommune- og/eller fylkesgrenser. 
