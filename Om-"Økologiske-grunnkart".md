@@ -9,7 +9,7 @@ Miljødirektoratet har i samråd med direktoratsgruppen utarbeidet kriterier for
 
 Gruppen er en viktig rådgiver til Miljødirektoratets arbeid med grunnkartet.
 
-## Liste over medlemmer i Direkortatsgruppa for økologisk grunnkart
+## Liste over medlemmer i Direktoratsgruppa for økologisk grunnkart
 * Miljødirektoratet
 * Artsdatabanken
 * Fiskeridirektoratet
