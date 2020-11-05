@@ -26,4 +26,4 @@ Gruppen er en viktig rådgiver til Miljødirektoratets arbeid med grunnkartet.
 ## Dataeiere og datasett
 
 ## Geonorge
-Data i Økologiske grunnkart er  tilgjengelig i [Geonorges Kartkatalog](https://kartkatalog.geonorge.no/?nationalinitiative=%C3%98kologiskGrunnkart) og [Google](https://google.com) (test tekst).
+Data i Økologiske grunnkart er  tilgjengelig i [Geonorges Kartkatalog](https://kartkatalog.geonorge.no/?nationalinitiative=%C3%98kologiskGrunnkart).
