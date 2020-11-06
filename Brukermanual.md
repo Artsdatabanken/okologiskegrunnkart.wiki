@@ -33,5 +33,7 @@ Etter å ha klikket i kartet vil du i venstremargens infoboks kunne nakismere et
 ## Polygon
 Du kan enten få informasjon fra et punkt eller ved hjelp av et polygon. Du velger variant øverst til venstre i kartvinduet. Her kan du selv definere et eget polygon (ved å tegne i kartet), elelr velge fra en predefinert list over tilgjegnelige geometrioer (fylker, kommuner, eiendommer). Ved å velge f.eks. kommune, og deretter klikke rundt i kartet endres polygonet i tråd med hvor du klikker.
 
-Du kan også få generert en arealrapport i denne modusen. Etter å ha valgt hvilket polygon du ønsker, går du videre til "arealrapport". Her krysser du av for hvilke datasett du ønsker at skal inngå i din arealrapport. Listen over tilgjengelige datasett er desvrerre ikke like omfattende som for punktinformasjon. Artsdatabaken vil legge til flere datasett i denne lsiten etter vhert som dataeiere tilbyr sine datasett som vektordata.
+## Arealrapport
+
+Du kan også få generert en arealrapport i denne modusen. Etter å ha valgt hvilket polygon du ønsker, går du videre til "arealrapport". Her krysser du av for hvilke datasett du ønsker at skal inngå i din arealrapport. Listen over tilgjengelige datasett er desverre ikke like omfattende som for punktinformasjon. Artsdatabaken vil legge til flere datasett i denne listen etter hvert som dataeiere tilbyr sine datasett som vektordata.
 
