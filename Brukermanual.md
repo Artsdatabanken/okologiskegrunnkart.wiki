@@ -19,7 +19,7 @@ Mange av kartlagoppføringene inneholder flere varianter av uttegning/utfigureri
 Hver gang du aktiverer et kartlag blir tegnforklaringen for det aktuelle laget tilgjengelig i "Tegnforklaring" øverst i kartlagsmenyen. Antall aktive kartlag vises i et grønt symbol på ikonet for tegnforklaring. 
 
 ## Å søke på et sted eller etter et kartlag
-- Det er et globalt søk i forvatningsportalen. Du kan søke på fylke/kommune/stedsnavn/kartlag/tema i søkevinduet. Det er også mulig å søke på kommune-, gårds- og bruksnummer (eks. 5001-413-21)
+Det er et globalt søk i forvatningsportalen. Du kan søke på fylke/kommune/stedsnavn/kartlag/tema i søkevinduet. Det er også mulig å søke på kommune-, gårds- og bruksnummer (eks. 5001-413-21)
 
 ## Å filtrere listen over kartlag
 Alle kartlag er tilordnet tema og ulike "emneknagger" for å hjelpe brukeren å finne fram i de relevante kartlagene. Disse finner du i kartlagsmenyen "Filter". Tema og tags finner du også på hvert enkelt element i kartlagslista. Du kan også selv velge hvordan lista over kartlag skal sorteres.
@@ -42,5 +42,5 @@ Du kan også lagre polygoner du tegner/laster opp/velger,  for senere å benytte
  
 ## Arealrapport
 
-Du kan også få generert en arealrapport i denne modusen. Etter å ha valgt hvilket polygon du ønsker, går du videre til "arealrapport". Her krysser du av for hvilke datasett du ønsker at skal inngå i din arealrapport. Listen over tilgjengelige datasett er desverre ikke like omfattende som for punktinformasjon. Artsdatabaken vil legge til flere datasett i denne listen etter hvert som dataeiere tilbyr sine datasett som vektordata.
+Du kan også få generert en arealrapport i denne modusen. Etter å ha valgt hvilket polygon du ønsker, går du videre til "arealrapport". Her krysser du av for hvilke datasett du ønsker at skal inngå i din arealrapport. Listen over tilgjengelige datasett er dessverre ikke like omfattende som for punktinformasjon. Artsdatabaken vil legge til flere datasett i denne listen etter hvert som dataeiere tilbyr sine datasett som vektordata.
 
