@@ -7,7 +7,7 @@ Kart som vises i portalen, skal være tilgjengelig i Geonorge. I kartkatalogen t
 I portalen får du oversikt over alle de tilgjengelige kartlagene som dekkes av temaet økologisk grunnkart. Her kan du navigere, sortere og vise ulike temalag. Du kan også finne stedfestet informasjon ved å klikke hvor som helst kartet, eller søke på fylker, kommuner eller eiendommer. Det er også mulig å søke ved hjelp av navn eller fritekst.  
 
 ## Kriteriesett for utvelgelse av økologiske kart og administrative støttekart
-Kriteriesett- økologiske kartlag 
+Kriteriesett- økologiske kartlag: 
 •	Kart må vise stedfestet informasjon om arter, naturtyper, landskap eller miljøvariabler. Kart med høyest nytteverdi for etatene prioriteres. 
 •	Kartlag må ha oppgitt kilde og tilstrekkelig metodisk dokumentasjon.                                                                                
 •	Kartlag må ha god nok sikkerhet og stedskvalitet for sine tiltenkte bruksformål.                                                                                            
