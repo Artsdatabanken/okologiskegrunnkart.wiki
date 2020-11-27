@@ -19,10 +19,10 @@ Hver gang du aktiverer et kartlag blir tegnforklaringen for det aktuelle laget t
 Alle kartlag er tilordnet tema og ulike "emneknagger" for å hjelpe brukeren å finne fram i de relevante kartlagene. Disse finner du i kartlagsmenyen "Filter". Tema og emneknagger finner du også på hvert enkelt element i kartlagslista. Du kan også selv velge hvordan lista over kartlag skal sorteres; tematisk, alfabetisk eller etter dataeier.
 
 ## Favoritter
-Du kan selv tilpasse listen over hvilke kartlag du ønsker å se. Dette gjøres fra menyen su finner ved å klikke på knappen med tre horisontale linjer i øvre høyre hjørne, å velge "Editere favoritt kartlag". Du kanenkelt velge mellom "alle" og "favoritter" i eget ikon øverst i kartlagslisten. Favoritten lagres i nettlesere (indexed db).
+Du kan selv tilpasse listen over hvilke kartlag du ønsker å se. Dette gjøres fra menyen du finner ved å klikke på knappen med tre horisontale linjer i øvre høyre hjørne, å velge "Editere favoritt kartlag". Du kan enkelt velge mellom "alle" og "favoritter" i eget ikon øverst i kartlagslisten. Favorittene lagres i nettlesere (indexed db).
 
 ## Søk
-Det er et globalt søk i forvatningsportalen. Du kan søke på fylke/kommune/stedsnavn/kartlag/tema i søkevinduet. Det er også mulig å søke på kommune-, gårds- og bruksnummer (eks. 5001-413-21). Etter å ha skrevet inn i søkevinduet vil du umiddelbart få forslag opp i en liste nedenfor søkevinduet. Du kan også trykke "søk" eller trykke "enter". DA vil du komme til et søkeresultat, og søketreffene er sotert etter kategoriene: "kartlag", "stedsnavn", "adresser" og "eiendommer". Ved å klikke på et av disse fiore alternativene får du alle treff på ditt søk innen den aktuelle kategorien.
+Det er et globalt søk i forvatningsportalen. Du kan søke på fylke/kommune/stedsnavn/kartlag/tema i søkevinduet. Det er også mulig å søke på kommune-, gårds- og bruksnummer (eks. 5001-413-21). Etter å ha skrevet inn i søkevinduet vil du umiddelbart få forslag opp i en liste nedenfor søkevinduet. Du kan også trykke "søk" eller trykke "enter". Da vil du komme til et søkeresultat, og søketreffene er sotert etter kategoriene: "kartlag", "stedsnavn", "adresser" og "eiendommer". Ved å klikke på ett av disse fire alternativene får du alle treff på ditt søk innen den aktuelle kategorien.
 
 
 ## Klikk-i-kart
