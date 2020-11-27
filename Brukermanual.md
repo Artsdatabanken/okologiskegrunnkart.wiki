@@ -1,19 +1,19 @@
 ## Å bevege seg i kartet og bytte bakgrunnskart
-- Du kan panorere kartet ved å holle vesntre musknapp nede samtidig som du beveger musepekeren
-- Du kan zoome ut og inn i kartet ved å bruke "+" og "-" knappene i nedre høyre hjørne av kartet. Du kan også   zoome ut og inn ved å bruke scrollhjulet på musa
+- Du kan panorere kartet ved å holde venstre museknapp nede samtidig som du beveger musepekeren
+- Du kan zoome ut og inn i kartet ved å bruke "+" og "-" knappene i nedre høyre hjørne av kartet. Du kan også zoome ut og inn ved å bruke scrollhjulet på musa
 - Du kan endre bakgrunnskart via knappen i nedre venstre hjørne av kartet. 
   - Når du klikker på den får du opp de tilgjengelige alternativene
   - Når du klikker på en av disse knappene, byttes kartet
   - Klikk på den samme bakgrunnskartknappen igjen for å lukke boksen 
 
-## Å skru av og på et kartlag
+## Å slå av og på et kartlag
 Hvis du er på en større skjerm vil du finne en liste over tilgjengelige kartlag i en fane på høyresiden, og på mobiltelefon eller små skjermer vil denne samme listen befinne seg nederst i vinduet. Fremfor hvert av navnene på disse kartlagene vises det en knapp. Om du klikker på denne knappen, blir knappen grønn (aktiv), og kartlaget vil vises.
 
 ## Å velge kartlag 
 Mange av kartlagoppføringene inneholder flere varianter av uttegning/utfigurering. Ved å ekspandere kartlagselementet (liten hake helt til høyre) velger du selv hvilke som er synlige i kartet. Her kan du selv slå på/av de ulike variantene. Kartlag som inneholder mer enn en variant har en funksjon for å legge til alle varianter, denne er alltid plassert som øverste alternativ. 
 
 ## Tegnforklaring/legend
-Hver gang du aktiverer et kartlag blir tegnforklaringen for det aktuelle laget tilgjengelig i "Tegnforklaring" øverst i kartlagsmenyen. Antall aktive kartlag vises i et grønt symbol på ikonet for tegnforklaring. 
+Hver gang du aktiverer et kartlag blir tegnforklaringen for det aktuelle laget tilgjengelig i "Tegnforklaring" øverst i kartlagsmenyen. Antall aktive kartlag vises i et grønt symbol på ikonet for tegnforklaring. Dersom du ønsker å se tegnfoklaringen og kartlagslisten samtidig, velger du ikonet helt til høyre på tegnforklaringesfeltet. Da vil tegnforklarinen vises i vestre marg.
 
 ## Å søke på et sted eller etter et kartlag
 Det er et globalt søk i forvatningsportalen. Du kan søke på fylke/kommune/stedsnavn/kartlag/tema i søkevinduet. Det er også mulig å søke på kommune-, gårds- og bruksnummer (eks. 5001-413-21). Etter å ha skrevet inn i søkevinduet vil du umiddelbart få forslag opp i en liste nedenfor søkevinduet. Du kan også trykke "søk" eller trykke "enter". DA vil du komme til et søkeresultat, og søketreffene er sotert etter kategoriene: "kartlag", "stedsnavn", "adresser" og "eiendommer". Ved å klikke på et av disse fiore alternativene får du alle treff på ditt søk innen den aktuelle kategorien.
