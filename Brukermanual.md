@@ -31,11 +31,11 @@ Etter å ha klikket i kartet vil du i venstremargens infoboks kunne ekspandere e
 Du kan enten få informasjon fra et punkt eller ved hjelp av et polygon. Du velger variant øverst til venstre i kartvinduet. Her kan du selv:
 * definere et eget polygon (ved å tegne i kartet)
 * laste opp et eget polygon (.geojson i de fleste projeksjoner)
-* velge fra en predefinert list over tilgjegnelige geometrioer (fylker, kommuner, eiendommer)
+* velge fra en predefinert list over tilgjegnelige geometrier (fylker, kommuner, eiendommer)
 
-Ved å velge f.eks. kommune, og deretter klikke rundt i kartet endres polygonet i tråd med hvor du klikker.
+Ved å velge f.eks. eiendom, og deretter klikke i kartet endres polygonet i tråd med hvor du klikker.
 
-Du kan også lagre polygoner du tegner/laster opp/velger,  for senere å benytte de samme objektene til videre arbeid. Polygonene lagres i nettleseren (local storage).
+Du kan også lagre polygoner du tegner/laster opp/velger,  for senere å benytte de samme objektene til videre arbeid. Polygonene lagres i nettleseren (local storage). Du kan selv navngi polygonene for enklere å finne tilbake til dem.
  
 ## Arealrapport
 
