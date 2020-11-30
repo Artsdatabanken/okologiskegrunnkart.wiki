@@ -26,20 +26,18 @@ Kriteriesett- administrative støttekart
 
 
 ## Medlemmer i Direktoratsgruppa for økologisk grunnkart
-* Miljødirektoratet
-* Fiskeridirektoratet
-* Forsvarsbygg
-* Jernbanedirektoratet
-* Kartverket
-* Kystverket
-* Landbruksdirektoratet
-* Norges Geologiske Undersøkelse
-* Norges vassdrags- og energidirektorat
-* Vegdirektoratet
-* Norsk Polarinstitutt
-* Direktoratet for mineralforvaltning med Bergmesteren for Svalbard
-
-## Dataeiere og datasett
+* [Miljødirektoratet](https://www.miljodirektoratet.no/)
+* [Fiskeridirektoratet](https://www.fiskeridir.no/)
+* [Forsvarsbygg](https://www.forsvarsbygg.no/)
+* [Jernbanedirektoratet](https://www.jernbanedirektoratet.no/)
+* [Kartvverket](https://www.kartverket.no/)
+* [Kystverket](https://www.kystverket.no/)
+* [Landbruksdirektoratet](https://www.landbruksdirektoratet.no/no/)
+* [Norges Geologiske Undersøkelse](https://www.ngu.no/)
+* [Norges vassdrags- og energidirektorat](https://www.nve.no/)
+* [Vegdirektoratet](https://www.vegvesen.no/)
+* [Norsk Polarinstitutt](https://www.npolar.no/)
+* [Direktoratet for mineralforvaltning med Bergmesteren for Svalbard](https://dirmin.no/)
 
 ## Geonorge
 Data i Økologiske grunnkart er  tilgjengelig i [Geonorges Kartkatalog](https://kartkatalog.geonorge.no/?nationalinitiative=%C3%98kologiskGrunnkart).
