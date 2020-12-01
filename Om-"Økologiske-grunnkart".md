@@ -35,7 +35,7 @@ Kriteriesett- administrative støttekart
 * [Landbruksdirektoratet](https://www.landbruksdirektoratet.no/no/)
 * [Norges Geologiske Undersøkelse](https://www.ngu.no/)
 * [Norges vassdrags- og energidirektorat](https://www.nve.no/)
-* [Vegdirektoratet](https://www.vegvesen.no/)
+* [Statens Vegvesen](https://www.vegvesen.no/)
 * [Norsk Polarinstitutt](https://www.npolar.no/)
 * [Direktoratet for mineralforvaltning med Bergmesteren for Svalbard](https://dirmin.no/)
 
