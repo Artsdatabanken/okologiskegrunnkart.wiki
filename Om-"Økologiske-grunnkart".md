@@ -30,7 +30,7 @@ Kriteriesett- administrative støttekart
 * [Fiskeridirektoratet](https://www.fiskeridir.no/)
 * [Forsvarsbygg](https://www.forsvarsbygg.no/)
 * [Jernbanedirektoratet](https://www.jernbanedirektoratet.no/)
-* [Kartvverket](https://www.kartverket.no/)
+* [Kartverket](https://www.kartverket.no/)
 * [Kystverket](https://www.kystverket.no/)
 * [Landbruksdirektoratet](https://www.landbruksdirektoratet.no/no/)
 * [Norges Geologiske Undersøkelse](https://www.ngu.no/)
