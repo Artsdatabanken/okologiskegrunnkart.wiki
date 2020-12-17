@@ -22,8 +22,8 @@ Alle kartlag er tilordnet tema og ulike "emneknagger" for å hjelpe brukeren å 
 Du kan selv tilpasse listen over hvilke kartlag du ønsker å se. Dette gjøres fra menyen du finner ved å klikke på knappen med tre horisontale linjer i øvre høyre hjørne, å velge "Editere favoritt kartlag". Du kan enkelt velge mellom "alle" og "favoritter" i eget ikon øverst i kartlagslisten. Favorittene lagres i nettlesere (indexed db).
 
 ## Søk
-Det er et globalt søk i forvatningsportalen. Du kan søke på fylke/kommune/stedsnavn/kartlag/tema i søkevinduet. Det er også mulig å søke på kommune-, gårds- og bruksnummer (eks. 5001-413-21). Etter å ha skrevet inn i søkevinduet vil du umiddelbart få forslag opp i en liste nedenfor søkevinduet. Du kan også trykke "søk" eller trykke "enter". Da vil du komme til et søkeresultat, og søketreffene er sortert etter kategoriene: "kartlag", "stedsnavn", "adresser" og "eiendommer". Ved å klikke på ett av disse fire alternativene får du alle treff på ditt søk innen den aktuelle kategorien.
-
+Det er et globalt søk i forvatningsportalen. Du kan søke på fylke/kommune/stedsnavn/kartlag/tema i søkevinduet. Det er også mulig å søke på kommune-, gårds- og bruksnummer (eks. 5001-413-21), og et geografisk punkt (lat, lng). Koordinatene i søket er i desimalgrader (eks. 71.1856, 25.6757).
+Etter å ha skrevet inn i søkevinduet vil du umiddelbart få forslag opp i en liste nedenfor søkevinduet. Du kan også trykke "søk" eller trykke "enter". Da vil du komme til et søkeresultat, og søketreffene er sortert etter kategoriene: "kartlag", "punkt", "stedsnavn", "adresser" og "eiendommer". Ved å klikke på ett av disse fem alternativene får du alle treff på ditt søk innen den aktuelle kategorien.
 
 ## Klikk-i-kart
 Ved å klikke med musas venstreknapp på et punkt i kartet vil du åpnes et vindu i venstremargen med informasjon tilgjengelig i dette punktet. Stedsnavn, fylke/kommune, eiendomsformasjon og koordinater vilt alltid vises etter et klikk. Du vil også få treff i kartlagene du har aktivert/aktive. Ønsker du å se informasjon også fra kartlag du ikke har aktive velger du "Søk informasjon for alle lag i dette punktet". Under hvert element i lista som dukker opp ser du tilgjengelig informasjon fra de aktuelle kartlaga. Antall treff i de ulike kartlagene angis med en grønn boble i ikonet for kartlaget. Ved å klikke på elementet får du detaljert informasjon om hva som finnes i det aktuelle området, og kan dersom dataeier tilbyr et faktaark finner du en lenke her.
@@ -44,3 +44,7 @@ Du kan også lagre polygoner du tegner/laster opp/velger, for senere å benytte 
 ## Arealrapport
 
 Du kan også få generert en arealrapport i denne modusen. Etter å ha valgt hvilket polygon du ønsker, går du videre til "arealrapport". Her krysser du av for hvilke datasett du ønsker at skal inngå i din arealrapport. Listen over tilgjengelige datasett er dessverre ikke like omfattende som for punktinformasjon. Artsdatabanken vil legge til flere datasett i denne listen etter hvert som dataeiere tilbyr sine datasett som vektordata.
+
+## Lenke
+
+Lenka fra portalen inneholder de aktive og punktet du sist klikket på. Dette gjør at du kan kopiere lenka fra nettleseren din, og dele denne med andre.
