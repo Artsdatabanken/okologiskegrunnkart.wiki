@@ -1,5 +1,3 @@
-THIS IS A TEST!!!
-
 Denne kartportalen er utviklet på oppdrag fra Klima- og miljødepartementet som en del av satsningen på å øke kunnskapen om vår natur – økologisk grunnkart. Utviklingen av denne kartportalen er en viktig oppfølging av stortingsmeldingen Natur for livet. Portalen skal vise stedfestet informasjon om arter, naturtyper, landskap og miljøvariabler som er relevant for forekomsten av dette mangfoldet. 
 
 Miljødirektoratet har sammen med Direktoratsgruppa for økologisk grunnkart utarbeidet kriterier for hvilke kart som kan vises i portalen. Gruppa skal på bakgrunn av disse kriteriene peke ut kart til portalen. 
